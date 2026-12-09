@@ -3,10 +3,10 @@
 Pour chaque section, note au fil de la semaine tes choix et tes difficultés : ce que tu as essayé, ce qui n’a pas marché, ce que tu as retenu. Quelques lignes suffisent, mais aucune section ne reste vide.
 
 ## La maquette
-Le lien Figma demande une connexion : la maquette n’a pas pu être consultée dans cette session.
+Maquette Figma consultée mercredi matin. L’accueil est composé sur un cadre mobile de 360 px de large ; le composant d’en-tête utilise le pictogramme du livre ouvert. Les composants montrent aussi les états du menu, le pied de page, les boutons, les étiquettes et les pictogrammes. Le style graphique reste à appliquer lors de l’étape CSS.
 
 ## Le HTML
-Les sept pages HTML sont créées à partir de `CONTENU.md`. Structure sémantique et liens de navigation ajoutés ; le rendu CSS et les interactions ne sont pas encore faits.
+Les sept pages HTML sont créées à partir de `CONTENU.md`, puis relues avec la maquette pour corriger les espaces typographiques et ajouter le pictogramme du livre ouvert dans l’en-tête. Le carrousel visible dans la maquette reste à développer à l’étape prévue. La vidéo sous-titrée et l’image du plan d’accès ne sont pas fournies dans le dépôt ; elles restent à intégrer.
 
 ## Le CSS
 Pas commencé : prévu mercredi après-midi, après le jalon HTML.
