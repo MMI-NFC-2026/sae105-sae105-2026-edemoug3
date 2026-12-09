@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Marque-Page</title>
+</head>
+<body>
+  <header>
+    <a href="index.html" aria-label="Marque-Page, accueil">Marque-Page</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="rencontres.html">Les rencontres</a></li>
+        <li><a href="la-librairie.html">La librairie</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <nav aria-label="Fil d’Ariane">
+      <ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Contact</li></ol>
+    </nav>
+    <h1>Contact</h1>
+    <p>Un livre à commander, une rencontre à réserver, une idée de club ? Écrivez-nous, ou passez nous voir : le café est toujours chaud.</p>
+
+    <form method="post">
+      <p>
+        <label for="nom">Nom</label>
+        <input id="nom" name="nom" autocomplete="name" required>
+      </p>
+      <p>
+        <label for="courriel">Courriel</label>
+        <input id="courriel" name="courriel" type="email" autocomplete="email" aria-describedby="aide-courriel" required>
+        <small id="aide-courriel">Pour vous répondre — jamais transmis.</small>
+      </p>
+      <p>
+        <label for="telephone">Téléphone (facultatif)</label>
+        <input id="telephone" name="telephone" type="tel" autocomplete="tel">
+      </p>
+      <p>
+        <label for="objet">Objet</label>
+        <select id="objet" name="objet" required>
+          <option>Réserver une rencontre</option>
+          <option>Commander un livre</option>
+          <option>Club de lecture</option>
+          <option>Autre</option>
+        </select>
+      </p>
+      <p>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+      </p>
+      <p>
+        <input id="consentement" name="consentement" type="checkbox" required>
+        <label for="consentement">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+      </p>
+      <button type="submit">Envoyer le message</button>
+    </form>
+
+    <section aria-labelledby="nous-trouver">
+      <h2 id="nous-trouver">Nous trouver</h2>
+      <address>21 rue des Tilleuls, 25200 Montbéliard<br><a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a><br><a href="tel:+33353010088">03 53 01 00 88</a></address>
+      <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+      <p>Plan d’accès : une image à fournir.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">Marque-Page</a><br>Librairie indépendante et café</p>
+    <address>21 rue des Tilleuls, 25200 Montbéliard<br>Courriel : <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a><br>Téléphone : <a href="tel:+33353010088">03 53 01 00 88</a></address>
+    <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+    <nav aria-label="Navigation de pied de page">
+      <ul>
+        <li><a href="rencontres.html">Les rencontres</a></li>
+        <li><a href="la-librairie.html">La librairie</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+    <p>© 2027 Marque-Page</p>
+  </footer>
+</body>
+</html>
