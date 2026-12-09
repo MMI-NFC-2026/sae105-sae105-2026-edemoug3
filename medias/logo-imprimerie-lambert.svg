@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110">
+  <rect x="1" y="1" width="318" height="108" rx="8" fill="#f7f2e9" stroke="#a3453d" stroke-width="2"/>
+  <path d="M29 27h39v49H29z" fill="#a3453d"/>
+  <path d="M38 37h21M38 47h21M38 57h16" fill="none" stroke="#f7f2e9" stroke-linecap="round" stroke-width="3"/>
+  <path d="M44 70h33" fill="none" stroke="#42413e" stroke-linecap="round" stroke-width="3"/>
+  <text x="91" y="46" fill="#42413e" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">IMPRIMERIE</text>
+  <text x="91" y="75" fill="#a3453d" font-family="Georgia,serif" font-size="23" font-weight="700" letter-spacing="2">LAMBERT</text>
+</svg>

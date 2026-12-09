@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110">
+  <rect x="1" y="1" width="318" height="108" rx="8" fill="#f3f5f2" stroke="#31594e" stroke-width="2"/>
+  <path d="M28 66h47M34 66c4-26 13-36 24-36s20 10 24 36M39 66v10m38-10v10M27 79h54" fill="none" stroke="#31594e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M42 54h32" fill="none" stroke="#8a6c45" stroke-linecap="round" stroke-width="2"/>
+  <text x="102" y="47" fill="#183c35" font-family="Georgia,serif" font-size="20" font-weight="700">ÉDITIONS</text>
+  <text x="102" y="75" fill="#31594e" font-family="Georgia,serif" font-size="21" letter-spacing="1">DU PONT-LEVIS</text>
+</svg>

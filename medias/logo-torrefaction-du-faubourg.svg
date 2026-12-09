@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110">
+  <rect x="1" y="1" width="318" height="108" rx="8" fill="#f3eee6" stroke="#7c4a2d" stroke-width="2"/>
+  <path d="M47 24c-12 0-22 13-22 29s10 29 22 29 22-13 22-29-10-29-22-29Z" fill="#7c4a2d"/>
+  <path d="M34 69c13-8 22-21 26-35" fill="none" stroke="#f3eee6" stroke-linecap="round" stroke-width="4"/>
+  <text x="84" y="49" fill="#3c291f" font-family="Georgia,serif" font-size="21" font-weight="700">TORRÉFACTION</text>
+  <text x="84" y="76" fill="#7c4a2d" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">DU FAUBOURG</text>
+</svg>

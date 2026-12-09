@@ -450,6 +450,51 @@ main > section > ul li {
   margin-block: 0.4rem;
 }
 
+.library-video {
+  margin: 1.5rem 0;
+}
+
+.library-video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 256 / 135;
+  background: var(--color-ink);
+}
+
+.partner-logos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.partner-logos li {
+  display: flex;
+  min-width: 0;
+  min-height: 5rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border: 1px solid var(--color-line);
+  background: #f8fafc;
+}
+
+.partner-logos img {
+  width: 100%;
+  max-height: 4.5rem;
+  object-fit: contain;
+}
+
+.contact-map {
+  margin: 1.5rem 0 0;
+}
+
+.contact-map img {
+  aspect-ratio: 12 / 7;
+}
+
 main > article > section {
   margin-block: 2rem;
 }

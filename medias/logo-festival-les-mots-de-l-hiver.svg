@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110">
+  <rect x="1" y="1" width="318" height="108" rx="8" fill="#eef2f8" stroke="#293b64" stroke-width="2"/>
+  <path d="M49 22v52m-22-39 44 26m0-26L27 65M31 28l36 42m0-42L31 70" fill="none" stroke="#607da9" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="49" cy="48" r="7" fill="#c05a52"/>
+  <text x="91" y="38" fill="#293b64" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">FESTIVAL</text>
+  <text x="91" y="62" fill="#182744" font-family="Georgia,serif" font-size="18" font-weight="700">LES MOTS</text>
+  <text x="91" y="84" fill="#536c94" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">DE L’HIVER</text>
+</svg>

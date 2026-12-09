@@ -21,3 +21,9 @@ Les polices **Chivo Mono** et **Public Sans** reprennent les styles de la maquet
 | `fiche-1-galerie-2.jpg` | Fiche 1 · galerie | Photo de [Jingxi Lau](https://unsplash.com/@imajingation?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/man-in-white-dress-shirt-sitting-on-chair-iEirSAd7sk4?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-1.jpg` | Fiche 2 · galerie | Photo de [Priscilla Du Preez 🇨🇦](https://unsplash.com/@priscilladupreez?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/woman-in-brown-long-sleeve-shirt-sitting-by-the-window-GgtxccOjIXE?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-2.jpg` | Fiche 2 · galerie | Photo de [Angelina](https://unsplash.com/@anges360?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/bookshelves-and-cafe-counter-interior-iiPnUo-zOr8?utm_source=sae105_kit&utm_medium=referral) |
+
+## Autres médias
+
+- `medias/rencontre-librairie-pexels.mp4` — vidéo de [cottonbro studio](https://www.pexels.com/@cottonbro/) sur [Pexels](https://www.pexels.com/video/a-man-reading-a-book-in-a-room-with-people-4865386/), licence [Pexels](https://www.pexels.com/license/). Durée : 1 min 02, poids : 41,5 Mio. Les sous-titres descriptifs français sont dans `medias/rencontre-librairie-fr.vtt`.
+- `medias/plan-acces-montbeliard.png` — carte réalisée à partir des données [OpenStreetMap](https://www.openstreetmap.org/copyright) et de ses contributeurs, sous licence [ODbL 1.0](https://opendatacommons.org/licenses/odbl/). Le repère est indicatif, l’adresse appartenant au client fictif.
+- Les quatre logos des partenaires fictifs dans `medias/` sont des créations originales réalisées pour ce site.
