@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
   <title>Les rencontres de l’hiver — Marque-Page</title>
 </head>
 <body>
@@ -14,14 +15,22 @@
       </svg>
       <span>Marque-Page</span>
     </a>
-    <nav aria-label="Navigation principale">
-      <ul>
-        <li><a href="rencontres.html" aria-current="page">Les rencontres</a></li>
-        <li><a href="la-librairie.html">La librairie</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
-      </ul>
-    </nav>
+    <details class="site-menu">
+      <summary aria-label="Ouvrir ou fermer le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <span class="visually-hidden">Menu</span>
+      </summary>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="rencontres.html" aria-current="page">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </details>
   </header>
 
   <main>
@@ -53,38 +62,38 @@
 
     <section aria-labelledby="liste-rendez-vous">
       <h2 id="liste-rendez-vous">6 rendez-vous cet hiver</h2>
-      <div>
-        <article>
+      <div class="event-grid">
+        <article class="event-card">
           <img src="medias/item-1-rencontre-avec-helene-varenne.jpg" alt="Pile de romans neufs sur une table">
           <p>Rencontre</p>
           <h3><a href="rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h3>
           <p><time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time><br>Sur réservation · 40 places</p>
         </article>
-        <article>
+        <article class="event-card">
           <img src="medias/item-2-club-de-lecture-premiers-romans.jpg" alt="Lecteurs autour d’une table, livres ouverts">
           <p>Club de lecture</p>
           <h3><a href="club-premiers-romans.html">Club de lecture : premiers romans</a></h3>
           <p><time datetime="2027-01-12T18:30">Mar. 12 janv. · 18 h 30</time><br>Entrée libre · 15 places</p>
         </article>
-        <article>
+        <article class="event-card">
           <img src="medias/item-3-contes-au-coin-du-feu.jpg" alt="Album illustré ouvert, avec des mains d’enfant">
           <p>Lecture jeunesse</p>
           <h3>Contes au coin du feu</h3>
           <p><time datetime="2027-01-13T15:00">Mer. 13 janv. · 15 h</time><br>Dès 4 ans · gratuit</p>
         </article>
-        <article>
+        <article class="event-card">
           <img src="medias/item-4-rencontre-avec-samuel-kerbrat.jpg" alt="Table de dédicace, un stylo et un livre">
           <p>Rencontre</p>
           <h3>Rencontre avec Samuel Kerbrat</h3>
           <p><time datetime="2027-01-23T17:00">Sam. 23 janv. · 17 h</time><br>Sur réservation · 40 places</p>
         </article>
-        <article>
+        <article class="event-card">
           <img src="medias/item-5-club-de-lecture-polars.jpg" alt="Roman policier et tasse de café">
           <p>Club de lecture</p>
           <h3>Club de lecture : polars</h3>
           <p><time datetime="2027-01-26T18:30">Mar. 26 janv. · 18 h 30</time><br>Entrée libre · 15 places</p>
         </article>
-        <article>
+        <article class="event-card">
           <img src="medias/item-6-atelier-d-ecriture.jpg" alt="Carnet et stylo sur une table en bois">
           <p>Atelier</p>
           <h3>Atelier d’écriture : la nouvelle</h3>
