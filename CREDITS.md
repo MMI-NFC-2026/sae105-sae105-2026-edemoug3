@@ -4,6 +4,10 @@ Toutes les photos viennent d'[Unsplash](https://unsplash.com/?utm_source=sae105_
 
 Fournies en JPEG, 1920 px au plus sur le plus grand côté. À toi de les exporter dans la bonne taille et le bon format.
 
+## Polices
+
+Les polices **Chivo Mono** et **Public Sans** reprennent les styles de la maquette Figma. Elles sont fournies par [Google Fonts](https://fonts.google.com/) et distribuées sous la licence [SIL Open Font License 1.1](https://openfontlicense.org/). Les fichiers utilisés sont hébergés localement dans `fonts/` ; les avis de copyright et le texte de la licence sont dans `fonts/OFL.txt`.
+
 | Fichier | Emplacement | Crédit à reprendre |
 |---|---|---|
 | `accroche.jpg` | Accroche | Photo de [BanhKem 236](https://unsplash.com/@yutaka_toshiro_236?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/cozy-cafe-interior-with-bookshelves-and-seating-areas-xoKbH8VERR0?utm_source=sae105_kit&utm_medium=referral) |
