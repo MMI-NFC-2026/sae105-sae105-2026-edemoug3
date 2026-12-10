@@ -45,25 +45,32 @@
     <section aria-labelledby="prochaines-rencontres">
       <h2 id="prochaines-rencontres">Les prochaines rencontres</h2>
       <p>Entrée libre dans la limite des places. Pour les rencontres d’auteurs, réservez : la salle est petite et se remplit vite.</p>
-      <div class="event-grid">
-        <article class="event-card">
-          <img src="medias/item-1-rencontre-avec-helene-varenne.jpg" alt="Pile de romans neufs sur une table">
-          <p>Rencontre</p>
-          <h3><a href="rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h3>
-          <p><time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time><br>Sur réservation · 40 places</p>
-        </article>
-        <article class="event-card">
-          <img src="medias/item-2-club-de-lecture-premiers-romans.jpg" alt="Lecteurs autour d’une table, livres ouverts">
-          <p>Club de lecture</p>
-          <h3><a href="club-premiers-romans.html">Club de lecture : premiers romans</a></h3>
-          <p><time datetime="2027-01-12T18:30">Mar. 12 janv. · 18 h 30</time><br>Entrée libre · 15 places</p>
-        </article>
-        <article class="event-card">
-          <img src="medias/item-3-contes-au-coin-du-feu.jpg" alt="Album illustré ouvert, avec des mains d’enfant">
-          <p>Lecture jeunesse</p>
-          <h3>Contes au coin du feu</h3>
-          <p><time datetime="2027-01-13T15:00">Mer. 13 janv. · 15 h</time><br>Dès 4 ans · gratuit</p>
-        </article>
+      <div class="event-carousel" data-carousel>
+        <div class="carousel-controls">
+          <button class="carousel-button" type="button" data-carousel-previous hidden>Précédent</button>
+          <button class="carousel-button" type="button" data-carousel-next hidden>Suivant</button>
+        </div>
+        <div class="event-track" data-carousel-track tabindex="0" aria-label="Les prochaines rencontres">
+          <article class="event-card" data-carousel-slide>
+            <img src="medias/item-1-rencontre-avec-helene-varenne.jpg" alt="Pile de romans neufs sur une table">
+            <p>Rencontre</p>
+            <h3><a href="rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h3>
+            <p><time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time><br>Sur réservation · 40 places</p>
+          </article>
+          <article class="event-card" data-carousel-slide>
+            <img src="medias/item-2-club-de-lecture-premiers-romans.jpg" alt="Lecteurs autour d’une table, livres ouverts">
+            <p>Club de lecture</p>
+            <h3><a href="club-premiers-romans.html">Club de lecture : premiers romans</a></h3>
+            <p><time datetime="2027-01-12T18:30">Mar. 12 janv. · 18 h 30</time><br>Entrée libre · 15 places</p>
+          </article>
+          <article class="event-card" data-carousel-slide>
+            <img src="medias/item-3-contes-au-coin-du-feu.jpg" alt="Album illustré ouvert, avec des mains d’enfant">
+            <p>Lecture jeunesse</p>
+            <h3>Contes au coin du feu</h3>
+            <p><time datetime="2027-01-13T15:00">Mer. 13 janv. · 15 h</time><br>Dès 4 ans · gratuit</p>
+          </article>
+        </div>
+        <p class="carousel-status" data-carousel-status aria-live="polite"></p>
       </div>
       <p><a class="button-link" href="rencontres.html">Tout le programme de l’hiver<svg class="button-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
     </section>
@@ -105,5 +112,6 @@
     </nav>
     <p>© 2027 Marque-Page</p>
   </footer>
+  <script src="carousel.js" defer></script>
 </body>
 </html>

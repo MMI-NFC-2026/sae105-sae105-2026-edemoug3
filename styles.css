@@ -226,9 +226,10 @@ h3 {
 h1 {
   max-width: 16ch;
   margin: 0 0 1rem;
-  background-image: linear-gradient(110deg, var(--color-ink) 0%, var(--color-accent-dark) 34%, #0f766e 62%);
+  /* Dark gradient stops preserve 4.5:1 contrast across the pale grid. */
+  background-image: linear-gradient(110deg, #0f172a 0%, #3730a3 34%, #0b5d57 62%);
   background-clip: text;
-  color: var(--color-ink);
+  color: #0f172a;
   font-size: clamp(1.75rem, 9.17vw, 2.0625rem);
   font-weight: 800;
   line-height: 1.05;
@@ -292,8 +293,17 @@ main > section[aria-labelledby="accroche-titre"] {
   margin: 0 -1.25rem 2rem;
   padding: 1.5rem 1.25rem 2rem;
   background-image:
-    repeating-linear-gradient(0deg, transparent 0 19px, rgb(15 23 42 / 7%) 19px 20px),
-    repeating-linear-gradient(90deg, transparent 0 19px, rgb(15 23 42 / 7%) 19px 20px);
+    repeating-linear-gradient(0deg, transparent 0 19px, rgb(15 23 42 / 2%) 19px 20px),
+    repeating-linear-gradient(90deg, transparent 0 19px, rgb(15 23 42 / 2%) 19px 20px);
+}
+
+main > section.minimal-hero {
+  margin: 0 -1.25rem 2rem;
+  padding: 1.5rem 1.25rem;
+  background-color: #fff;
+  background-image:
+    repeating-linear-gradient(0deg, transparent 0 19px, rgb(15 23 42 / 2%) 19px 20px),
+    repeating-linear-gradient(90deg, transparent 0 19px, rgb(15 23 42 / 2%) 19px 20px);
 }
 
 main > section[aria-labelledby="prochaines-rencontres"] {
@@ -316,6 +326,64 @@ main img {
   grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   margin-block: 1.5rem;
+}
+
+.event-carousel {
+  margin-block: 1.5rem;
+}
+
+.carousel-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.carousel-button {
+  min-height: 2.75rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--color-accent-dark);
+  border-radius: 0.2rem;
+  background: #fff;
+  color: var(--color-accent-dark);
+  font: 700 0.875rem/1.2 var(--font-display);
+  cursor: pointer;
+}
+
+.carousel-button:hover:not(:disabled) {
+  background: #e9e7ff;
+}
+
+.carousel-button:disabled {
+  border-color: var(--color-line);
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+.event-track {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin-block: 0.75rem;
+}
+
+.event-carousel.is-ready .event-track {
+  position: relative;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+
+.event-carousel.is-ready .event-track > .event-card {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+.carousel-status {
+  margin: 0;
+  color: #475569;
+  font-size: 0.875rem;
+  text-align: center;
 }
 
 .event-card {
@@ -364,6 +432,42 @@ main img {
   color: var(--color-accent-dark);
   text-decoration: underline;
   text-decoration-thickness: 1px;
+}
+
+.favorite-books {
+  display: grid;
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+
+.favorite-book {
+  padding: 1rem;
+  border: 1px solid var(--color-line);
+  background: #f8fafc;
+}
+
+.favorite-book h3 {
+  margin: 0;
+}
+
+.favorite-book__author {
+  margin-block: 0.25rem 0.75rem;
+  color: #475569;
+}
+
+.favorite-book blockquote {
+  padding: 0.9rem;
+  background: #eef2ff;
+  color: var(--color-ink);
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+.favorite-book__reviewer {
+  margin: 0.75rem 0 0;
+  color: var(--color-accent-dark);
+  font-size: 0.875rem;
+  font-weight: 700;
 }
 
 .button-link,
