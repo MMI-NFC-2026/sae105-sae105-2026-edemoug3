@@ -24,6 +24,7 @@ Les 11 images du dépôt sont déjà en JPEG et leur plus grand côté est de 1 
 `carousel.js` gère le carrousel d’accueil. `photo-viewer.js` ajoute une boîte de dialogue modale aux images de la rencontre avec Hélène Varenne et du club de lecture : navigation entre les photos, fermeture, légendes disponibles et retour du focus à la photo ouverte.
 
 ## L’hébergement et la mise en ligne
-Le site n’est pas encore publié. L’hébergeur, son adresse et l’URL du site restent à renseigner après le choix et la configuration de la plateforme ; ces informations ne sont pas inventées.
+Le site est publié sur Netlify à l’adresse https://marquepages.netlify.app (vérifiée : réponse HTTP 200). Le README contient aussi cette URL.
 
 ## L’IA
+Pour préparer le portfolio, j’ai demandé à l’IA une petite aide pour repérer des preuves dans les fichiers, organiser le tableau des apprentissages critiques et formuler une trace. J’ai vérifié les éléments cités dans le dépôt ; les niveaux proposés restent à confirmer selon mon autonomie réelle.

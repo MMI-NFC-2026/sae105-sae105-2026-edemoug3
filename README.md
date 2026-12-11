@@ -12,7 +12,7 @@
 
 - **Nom** : Eden DEMOUGE--BRUNCHER
 - **Groupe** : Gr A2
-- **URL du site** :
+- **URL du site** : https://marquepages.netlify.app
 - **URL Figma** : https://www.figma.com/design/rOTOaJDLsgX9iDCwdtK4xV
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
