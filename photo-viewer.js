@@ -9,15 +9,17 @@ if (photos.length) {
   dialog.setAttribute("aria-label", "Photo agrandie");
   dialog.innerHTML = `
     <div class="photo-viewer__controls">
-      <button class="photo-viewer__button" type="button" data-photo-previous>← Précédente</button>
-      <button class="photo-viewer__button" type="button" data-photo-next>Suivante →</button>
       <button class="photo-viewer__button photo-viewer__close" type="button" data-photo-close aria-label="Fermer la photo">×</button>
     </div>
     <figure class="photo-viewer__figure">
       <img class="photo-viewer__image" alt="">
       <figcaption class="photo-viewer__caption" data-photo-caption></figcaption>
     </figure>
-    <p class="photo-viewer__status" data-photo-status aria-live="polite"></p>
+    <div class="photo-viewer__navigation">
+      <button class="photo-viewer__button" type="button" data-photo-previous>← Précédente</button>
+      <button class="photo-viewer__button" type="button" data-photo-next>Suivante →</button>
+      <p class="photo-viewer__status" data-photo-status aria-live="polite"></p>
+    </div>
   `;
   document.body.append(dialog);
 

@@ -258,7 +258,7 @@ Marque-Page, SARL au capital de 10 000 €, 21 rue des Tilleuls, 25200 Montbé
 
 **Hébergement**
 
-[À compléter : l’hébergeur réel de votre site, son adresse.]
+Netlify
 
 **Données personnelles**
 
